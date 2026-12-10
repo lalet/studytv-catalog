@@ -1,0 +1,28 @@
+# Copy to .github/workflows/catalog.yml in the public catalog repo.
+name: catalog
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: catalog
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yt-dlp
+      - run: python build_catalog.py --config playlists.json --out catalog.json
+      - run: python check_catalog.py --config playlists.json --catalog catalog.json
+      - name: Commit if changed
+        run: |
+          git add catalog.json
+          git diff --quiet --cached && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update catalog"
+          git push
