@@ -29944,7 +29944,716 @@
      "views": 228000
     }
    ]
+  },
+  {
+   "slug": "@NeetCode",
+   "track": "dsa",
+   "level": "intermediate",
+   "title": "NeetCode",
+   "channel": "NeetCode",
+   "videos": [
+    {
+     "vid": "J19Ye-l1oJ8",
+     "title": "wtf happened to coding?",
+     "channel": "NeetCode",
+     "duration_s": 945,
+     "views": 217000
+    },
+    {
+     "vid": "-AUgb2HLYcU",
+     "title": "software engineering in 2026",
+     "channel": "NeetCode",
+     "duration_s": 945,
+     "views": 863000
+    },
+    {
+     "vid": "8nLuIJdesHg",
+     "title": "Is AI safety a hoax?",
+     "channel": "NeetCode",
+     "duration_s": 715,
+     "views": 74000
+    },
+    {
+     "vid": "LcfGpuPatSU",
+     "title": "Another win for China & Open Weight models",
+     "channel": "NeetCode",
+     "duration_s": 936,
+     "views": 135000
+    },
+    {
+     "vid": "Xk1lqrLxbzc",
+     "title": "Not this again",
+     "channel": "NeetCode",
+     "duration_s": 1317,
+     "views": 129000
+    },
+    {
+     "vid": "2AJAKx3dths",
+     "title": "xAI is actually back in the race with Grok 4.6",
+     "channel": "NeetCode",
+     "duration_s": 946,
+     "views": 29000
+    },
+    {
+     "vid": "hwl5p-0LG1c",
+     "title": "AI progress is slowing down?",
+     "channel": "NeetCode",
+     "duration_s": 968,
+     "views": 79000
+    },
+    {
+     "vid": "G0N9yxVHT38",
+     "title": "Big companies are hiring again - a closer look",
+     "channel": "NeetCode",
+     "duration_s": 982,
+     "views": 170000
+    },
+    {
+     "vid": "xhIQ-ijUmB4",
+     "title": "Finally, some truth about loop engineering",
+     "channel": "NeetCode",
+     "duration_s": 1038,
+     "views": 103000
+    },
+    {
+     "vid": "y1QId4-F2I0",
+     "title": "GPT 5.6 is here.. can we stop reading code now?",
+     "channel": "NeetCode",
+     "duration_s": 1009,
+     "views": 91000
+    },
+    {
+     "vid": "ZEFAlBd9SFg",
+     "title": "The slop must stop",
+     "channel": "NeetCode",
+     "duration_s": 790,
+     "views": 137000
+    },
+    {
+     "vid": "vM6DNlsdpsg",
+     "title": "Are we really doing this again",
+     "channel": "NeetCode",
+     "duration_s": 1319,
+     "views": 430000
+    },
+    {
+     "vid": "wUdjDWFz7RQ",
+     "title": "The AI delusion is getting worse.. something dark is brewing",
+     "channel": "NeetCode",
+     "duration_s": 917,
+     "views": 179000
+    },
+    {
+     "vid": "s4EOVsBO7Ck",
+     "title": "Why do companies lay off their best engineers? w/ Vasilios Syrakis",
+     "channel": "NeetCode",
+     "duration_s": 4450,
+     "views": null
+    },
+    {
+     "vid": "_qpFlXJJRag",
+     "title": "Every developer’s worst nightmare came true",
+     "channel": "NeetCode",
+     "duration_s": 1132,
+     "views": 52000
+    },
+    {
+     "vid": "Z8B4BSi35CI",
+     "title": "Why Programmers adopt Bad Ideas - Casey Muratori",
+     "channel": "NeetCode",
+     "duration_s": 4741,
+     "views": null
+    },
+    {
+     "vid": "Te9HXTQUo18",
+     "title": "The argument to learn CS in 2026",
+     "channel": "NeetCode",
+     "duration_s": 1176,
+     "views": 74000
+    },
+    {
+     "vid": "jdJ5jg0XSmU",
+     "title": "I don't like Programming",
+     "channel": "NeetCode",
+     "duration_s": 1109,
+     "views": 179000
+    },
+    {
+     "vid": "5PnP1gWGw20",
+     "title": "Anthropic thinks you're an idiot",
+     "channel": "NeetCode",
+     "duration_s": 869,
+     "views": 77000
+    },
+    {
+     "vid": "LCjkmbHOtys",
+     "title": "Claude Code's entire source code was leaked",
+     "channel": "NeetCode",
+     "duration_s": 1239,
+     "views": 174000
+    },
+    {
+     "vid": "IGsbARhERqc",
+     "title": "Building the Future of coding, OpenCode with Dax Raad",
+     "channel": "NeetCode",
+     "duration_s": 4372,
+     "views": 109000
+    },
+    {
+     "vid": "7z4Nl1WjE9I",
+     "title": "The End of Programming as we Know It",
+     "channel": "NeetCode",
+     "duration_s": 1097,
+     "views": 241000
+    },
+    {
+     "vid": "eTY2Lwnd2fI",
+     "title": "Coding Interviews in 2026",
+     "channel": "NeetCode",
+     "duration_s": 1339,
+     "views": 368000
+    },
+    {
+     "vid": "rv_ZacJYRFA",
+     "title": "Big-O Notation - Everything you Need for Coding Interviews",
+     "channel": "NeetCode",
+     "duration_s": 880,
+     "views": 80000
+    },
+    {
+     "vid": "uB9yZenVLzg",
+     "title": "This video will change your mind about the AI hype",
+     "channel": "NeetCode",
+     "duration_s": 1027,
+     "views": 1400000
+    },
+    {
+     "vid": "s3KhqPjBPaQ",
+     "title": "Python for Beginners - Full Course",
+     "channel": "NeetCode",
+     "duration_s": 14327,
+     "views": 221000
+    },
+    {
+     "vid": "2V7yPrxJ8Ck",
+     "title": "The LeetCode Fallacy",
+     "channel": "NeetCode",
+     "duration_s": 368,
+     "views": 730000
+    },
+    {
+     "vid": "UrcwDOEBzZE",
+     "title": "Most Common Concepts for Coding Interviews",
+     "channel": "NeetCode",
+     "duration_s": 368,
+     "views": 514000
+    },
+    {
+     "vid": "a3Aep-SygUA",
+     "title": "Leetcode 24 Hour Challenge (while learning Golang)",
+     "channel": "NeetCode",
+     "duration_s": 87436,
+     "views": 251000
+    },
+    {
+     "vid": "QHXET1G9Y5U",
+     "title": "I quit Amazon after two months",
+     "channel": "NeetCode",
+     "duration_s": 609,
+     "views": 840000
+    },
+    {
+     "vid": "l8dpetPPkFQ",
+     "title": "Google's Tech Stack (6 internal tools revealed)",
+     "channel": "NeetCode",
+     "duration_s": 547,
+     "views": 319000
+    },
+    {
+     "vid": "6pzoo2HXJT8",
+     "title": "My Last Day at Google",
+     "channel": "NeetCode",
+     "duration_s": 299,
+     "views": 603000
+    },
+    {
+     "vid": "8wysIxzqgPI",
+     "title": "My Brain after 569 Leetcode Problems",
+     "channel": "NeetCode",
+     "duration_s": 470,
+     "views": 3500000
+    },
+    {
+     "vid": "i53Gi_K3o7I",
+     "title": "20 System Design Concepts Explained in 10 Minutes",
+     "channel": "NeetCode",
+     "duration_s": 701,
+     "views": 1800000
+    },
+    {
+     "vid": "tAuRQs_d9F8",
+     "title": "8 Design Patterns EVERY Developer Should Know",
+     "channel": "NeetCode",
+     "duration_s": 587,
+     "views": 1300000
+    },
+    {
+     "vid": "SpOCDsxouJ4",
+     "title": "Technologies I'm Learning in 2023",
+     "channel": "NeetCode",
+     "duration_s": 577,
+     "views": 167000
+    },
+    {
+     "vid": "jgQjes7MgTM",
+     "title": "The BEST Coding Interview Roadmap in 2023 (free)",
+     "channel": "NeetCode",
+     "duration_s": 501,
+     "views": 479000
+    },
+    {
+     "vid": "D9IFZnIhoe4",
+     "title": "Will AI replace programmers?",
+     "channel": "NeetCode",
+     "duration_s": 248,
+     "views": 179000
+    },
+    {
+     "vid": "jPKTo1iGQiE",
+     "title": "Design Youtube - System Design Interview",
+     "channel": "NeetCode",
+     "duration_s": 1564,
+     "views": 589000
+    },
+    {
+     "vid": "dncBmGtYJ9g",
+     "title": "Is FAANG dead?",
+     "channel": "NeetCode",
+     "duration_s": 388,
+     "views": 117000
+    },
+    {
+     "vid": "o5n85GRKuzk",
+     "title": "Design Twitter - System Design Interview",
+     "channel": "NeetCode",
+     "duration_s": 1576,
+     "views": 681000
+    },
+    {
+     "vid": "46dZH7LDbf8",
+     "title": "Mock Google Coding Interview with a Meta Intern",
+     "channel": "NeetCode",
+     "duration_s": 2824,
+     "views": 1700000
+    },
+    {
+     "vid": "Hmf7a5u8nCk",
+     "title": "Tech Layoffs & Hiring Freezes",
+     "channel": "NeetCode",
+     "duration_s": 357,
+     "views": 338000
+    },
+    {
+     "vid": "akXP6pC0piE",
+     "title": "Anatomy of a Production App - System Design",
+     "channel": "NeetCode",
+     "duration_s": 665,
+     "views": 128000
+    },
+    {
+     "vid": "BgLTDT03QtU",
+     "title": "Big-O Notation - For Coding Interviews",
+     "channel": "NeetCode",
+     "duration_s": 1238,
+     "views": 842000
+    },
+    {
+     "vid": "0K_eZGS5NsU",
+     "title": "Python for Coding Interviews - Everything you need to Know",
+     "channel": "NeetCode",
+     "duration_s": 1578,
+     "views": 1000000
+    },
+    {
+     "vid": "qMky6D6YtXU",
+     "title": "Dynamic Programming 2D - Full Course - Python",
+     "channel": "NeetCode",
+     "duration_s": 11804,
+     "views": 151000
+    },
+    {
+     "vid": "_i4Yxeh5ceQ",
+     "title": "Dynamic Programming 1D - Full Course - Python",
+     "channel": "NeetCode",
+     "duration_s": 10759,
+     "views": 351000
+    },
+    {
+     "vid": "Y7UTvogADH0",
+     "title": "Maximum Performance of a Team - Leetcode 1383 - Python",
+     "channel": "NeetCode",
+     "duration_s": 893,
+     "views": 37000
+    },
+    {
+     "vid": "b1WpYxnuebQ",
+     "title": "Construct String from Binary Tree - Leetcode 606 - Python",
+     "channel": "NeetCode",
+     "duration_s": 600,
+     "views": 43000
+    },
+    {
+     "vid": "4G5t1HwHQD4",
+     "title": "How I Coded a SaaS (payments, database and frontend)",
+     "channel": "NeetCode",
+     "duration_s": 795,
+     "views": 152000
+    },
+    {
+     "vid": "VUVpTZVa7Ls",
+     "title": "Count Vowels Permutation - Dynamic Programming - Leetcode 1220 - Python",
+     "channel": "NeetCode",
+     "duration_s": 706,
+     "views": 48000
+    },
+    {
+     "vid": "5ueSge4n4bs",
+     "title": "Tech Stack I use at Google as a Software Engineer",
+     "channel": "NeetCode",
+     "duration_s": 435,
+     "views": 422000
+    },
+    {
+     "vid": "DmWirHqCq1s",
+     "title": "I made a FREE site for coding interviews",
+     "channel": "NeetCode",
+     "duration_s": 385,
+     "views": 56000
+    },
+    {
+     "vid": "RegQckCegDk",
+     "title": "Non-Decreasing Array - Leetcode 665 - Python",
+     "channel": "NeetCode",
+     "duration_s": 659,
+     "views": 73000
+    },
+    {
+     "vid": "D4T2N0yAr20",
+     "title": "Search Suggestions System - Leetcode 1268 - Python",
+     "channel": "NeetCode",
+     "duration_s": 796,
+     "views": 63000
+    },
+    {
+     "vid": "PFRzAysTvpo",
+     "title": "Working at Google - First Impressions as a Software Engineer",
+     "channel": "NeetCode",
+     "duration_s": 485,
+     "views": 462000
+    },
+    {
+     "vid": "rMj6KnxZu5M",
+     "title": "Top 5 Coding Interview MISTAKES (from a Google Engineer)",
+     "channel": "NeetCode",
+     "duration_s": 483,
+     "views": 156000
+    },
+    {
+     "vid": "nalYyLZgvCY",
+     "title": "N-Queens II - Leetcode 52 - Python",
+     "channel": "NeetCode",
+     "duration_s": 838,
+     "views": 44000
+    },
+    {
+     "vid": "KE8MQuwE2yA",
+     "title": "Range Sum Query 2D - Immutable - Leetcode 304 - Python",
+     "channel": "NeetCode",
+     "duration_s": 797,
+     "views": 93000
+    },
+    {
+     "vid": "qU32rTy_kOM",
+     "title": "Check if a String Contains all Binary Codes of Size K - Leetcode 1461 - Python",
+     "channel": "NeetCode",
+     "duration_s": 342,
+     "views": 20000
+    },
+    {
+     "vid": "uhYq27iSk9s",
+     "title": "Top 8 Data Structures for Coding Interviews",
+     "channel": "NeetCode",
+     "duration_s": 800,
+     "views": 188000
+    },
+    {
+     "vid": "q5ANAl8Z458",
+     "title": "132 Pattern - Leetcode 456 - Python",
+     "channel": "NeetCode",
+     "duration_s": 722,
+     "views": 84000
+    },
+    {
+     "vid": "w6LcypDgC4w",
+     "title": "Remove All Adjacent Duplicates in String II - Leetcode 1209 - Python",
+     "channel": "NeetCode",
+     "duration_s": 785,
+     "views": 65000
+    },
+    {
+     "vid": "bwgjvzMSlMQ",
+     "title": "The Resume that got me into Google - Software Engineer Resume Tips",
+     "channel": "NeetCode",
+     "duration_s": 822,
+     "views": 217000
+    },
+    {
+     "vid": "4SUJt3dP2Jc",
+     "title": "How I Failed the Google Coding Interview (and lessons I learned)",
+     "channel": "NeetCode",
+     "duration_s": 864,
+     "views": 1500000
+    },
+    {
+     "vid": "T53EyLPj4UM",
+     "title": "How I Cracked the Google Coding Interview (from unemployment)",
+     "channel": "NeetCode",
+     "duration_s": 764,
+     "views": 544000
+    },
+    {
+     "vid": "7vVEJwVvAlI",
+     "title": "Convert BST to Greater Tree - Leetcode 538 - Python",
+     "channel": "NeetCode",
+     "duration_s": 573,
+     "views": 29000
+    },
+    {
+     "vid": "U4hFQCa1Cq0",
+     "title": "Populating Next Right Pointers in Each Node - Leetcode 116 - Python",
+     "channel": "NeetCode",
+     "duration_s": 589,
+     "views": 63000
+    },
+    {
+     "vid": "nJYFh4Dl-as",
+     "title": "Shift 2D Grid - Leetcode 1260 - Python",
+     "channel": "NeetCode",
+     "duration_s": 618,
+     "views": 25000
+    },
+    {
+     "vid": "Id_tqGdsZQI",
+     "title": "Baseball Game - Leetcode 682 - Python",
+     "channel": "NeetCode",
+     "duration_s": 422,
+     "views": 51000
+    },
+    {
+     "vid": "Re_v0j0CRsg",
+     "title": "Find Eventual Safe States - Leetcode 802 - Python",
+     "channel": "NeetCode",
+     "duration_s": 798,
+     "views": 37000
+    },
+    {
+     "vid": "08sn_w4LWEE",
+     "title": "Car Pooling - Leetcode 1094 - Python",
+     "channel": "NeetCode",
+     "duration_s": 885,
+     "views": 41000
+    },
+    {
+     "vid": "aa2ijyWBBIc",
+     "title": "Best FREE Way to get Good at Coding Interviews in 2022",
+     "channel": "NeetCode",
+     "duration_s": 358,
+     "views": 189000
+    },
+    {
+     "vid": "JrxRYBwG6EI",
+     "title": "Valid Palindrome II - Leetcode 680 - Python",
+     "channel": "NeetCode",
+     "duration_s": 466,
+     "views": 89000
+    },
+    {
+     "vid": "_d0T_2Lk2qA",
+     "title": "Reverse String - 3 Ways - Leetcode 344 - Python",
+     "channel": "NeetCode",
+     "duration_s": 543,
+     "views": 105000
+    },
+    {
+     "vid": "YUF3_eBdzsk",
+     "title": "Split Array Largest Sum - Leetcode 410 - Python",
+     "channel": "NeetCode",
+     "duration_s": 1011,
+     "views": 152000
+    },
+    {
+     "vid": "RXy5RzGF5wo",
+     "title": "Binary Search Tree Iterator - Leetcode 173 - Python",
+     "channel": "NeetCode",
+     "duration_s": 767,
+     "views": 62000
+    },
+    {
+     "vid": "s4DPM8ct1pI",
+     "title": "Binary Search - Leetcode 704 - Python",
+     "channel": "NeetCode",
+     "duration_s": 580,
+     "views": 289000
+    },
+    {
+     "vid": "d-B_gk_gJtQ",
+     "title": "Two City Scheduling - Leetcode 1029 - Python",
+     "channel": "NeetCode",
+     "duration_s": 694,
+     "views": 34000
+    },
+    {
+     "vid": "XbaxWuHIWUs",
+     "title": "Boats to Save People - Leetcode 881 - Python",
+     "channel": "NeetCode",
+     "duration_s": 423,
+     "views": 44000
+    },
+    {
+     "vid": "gkINMhbbIbU",
+     "title": "Shortest Bridge - Leetcode 934 - Python",
+     "channel": "NeetCode",
+     "duration_s": 891,
+     "views": 50000
+    },
+    {
+     "vid": "68a1Dc_qVq4",
+     "title": "Next Greater Element I - Leetcode 496 - Python",
+     "channel": "NeetCode",
+     "duration_s": 893,
+     "views": 133000
+    },
+    {
+     "vid": "Z6idIicFDOE",
+     "title": "Maximum Frequency Stack - Leetcode 895 - Python",
+     "channel": "NeetCode",
+     "duration_s": 801,
+     "views": 45000
+    },
+    {
+     "vid": "j4KwhBziOpg",
+     "title": "Insert Delete GetRandom O(1) - Leetcode 380 - Python",
+     "channel": "NeetCode",
+     "duration_s": 807,
+     "views": 85000
+    },
+    {
+     "vid": "FzTYfsmtOso",
+     "title": "Repeated DNA Sequences - Leetcode 187 - Python",
+     "channel": "NeetCode",
+     "duration_s": 451,
+     "views": 47000
+    },
+    {
+     "vid": "ft0owvS5tQA",
+     "title": "Top 6 Coding Interview Concepts (Data Structures & Algorithms)",
+     "channel": "NeetCode",
+     "duration_s": 651,
+     "views": 780000
+    },
+    {
+     "vid": "evUFsOb_iLY",
+     "title": "Push Dominoes - Leetcode 838 - Python",
+     "channel": "NeetCode",
+     "duration_s": 1059,
+     "views": 30000
+    },
+    {
+     "vid": "g_S5WuasWUE",
+     "title": "Iterative & Recursive - Binary Tree Inorder Traversal - Leetcode 94 - Python",
+     "channel": "NeetCode",
+     "duration_s": 882,
+     "views": 169000
+    },
+    {
+     "vid": "5rHz_6s2Buw",
+     "title": "Arranging Coins - Leetcode 441 - Python",
+     "channel": "NeetCode",
+     "duration_s": 773,
+     "views": 53000
+    },
+    {
+     "vid": "EYeR-_1NRlQ",
+     "title": "4Sum - Leetcode 18 - Python",
+     "channel": "NeetCode",
+     "duration_s": 928,
+     "views": 131000
+    },
+    {
+     "vid": "OKcrLfR-8mE",
+     "title": "Continuous Subarray Sum - Leetcode 523 - Python",
+     "channel": "NeetCode",
+     "duration_s": 896,
+     "views": 107000
+    },
+    {
+     "vid": "VD9NACqBCw4",
+     "title": "Minimum Domino Rotations for Equal Row - Leetcode 1007 - Python",
+     "channel": "NeetCode",
+     "duration_s": 532,
+     "views": 16000
+    },
+    {
+     "vid": "iu0082c4HDE",
+     "title": "Evaluate Reverse Polish Notation - Leetcode 150 - Python",
+     "channel": "NeetCode",
+     "duration_s": 560,
+     "views": 195000
+    },
+    {
+     "vid": "8u-H6O_XQKE",
+     "title": "Longest Happy String - Leetcode 1405 - Python",
+     "channel": "NeetCode",
+     "duration_s": 790,
+     "views": 39000
+    },
+    {
+     "vid": "WDx6Y4i4xJ8",
+     "title": "Largest Number - Leetcode 179 - Python",
+     "channel": "NeetCode",
+     "duration_s": 617,
+     "views": 92000
+    },
+    {
+     "vid": "nhAsMabiVkM",
+     "title": "Remove Covered Intervals - Leetcode 1288 - Python",
+     "channel": "NeetCode",
+     "duration_s": 716,
+     "views": 17000
+    },
+    {
+     "vid": "aBbsfn863oA",
+     "title": "Design Circular Queue - Leetcode 622 - Python",
+     "channel": "NeetCode",
+     "duration_s": 1022,
+     "views": 46000
+    },
+    {
+     "vid": "cFabMOnJaq0",
+     "title": "Remove K Digits - Leetcode 402 - Python",
+     "channel": "NeetCode",
+     "duration_s": 876,
+     "views": 84000
+    },
+    {
+     "vid": "Kk6mXAzqX3Y",
+     "title": "Insertion Sort List - Leetcode 147 - Python",
+     "channel": "NeetCode",
+     "duration_s": 861,
+     "views": 46000
+    }
+   ]
   }
  ],
- "built": 1796951275
+ "built": 1796951315
 }
