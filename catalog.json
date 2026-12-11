@@ -29235,7 +29235,716 @@
      "views": 54000
     }
    ]
+  },
+  {
+   "slug": "@takeUforward",
+   "track": "dsa",
+   "level": "intermediate",
+   "title": "take U forward",
+   "channel": "take U forward",
+   "videos": [
+    {
+     "vid": "9L7ABYz7dSc",
+     "title": "Master Structures in C++ | Striver's A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2143,
+     "views": 5700
+    },
+    {
+     "vid": "vosZo2G4u6Y",
+     "title": "Dynamic Memory Allocation in C++ Explained | Striver's A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 1921,
+     "views": 5600
+    },
+    {
+     "vid": "1JLu_KpTI9k",
+     "title": "Master Pointers in C++ | Striver's A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2042,
+     "views": 7000
+    },
+    {
+     "vid": "xeScK9jHta4",
+     "title": "C++ Strings and Character Handling | Striver's A2Z Sheet",
+     "channel": "take U forward",
+     "duration_s": 3378,
+     "views": 8800
+    },
+    {
+     "vid": "Rh4QOEO-TjI",
+     "title": "C++ Vectors Explained from Scratch | Striver's A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2429,
+     "views": 9100
+    },
+    {
+     "vid": "e30joxK7UxM",
+     "title": "Master 2D Array Problems in C++ | Striver's A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 1630,
+     "views": 9100
+    },
+    {
+     "vid": "DF3seH9iNz4",
+     "title": "Everything We Built in November for YOU!",
+     "channel": "take U forward",
+     "duration_s": 255,
+     "views": 38000
+    },
+    {
+     "vid": "mNc5VDbkvdA",
+     "title": "2D Arrays in C++ Explained from Scratch | Striver's A2Z DSA",
+     "channel": "take U forward",
+     "duration_s": 1510,
+     "views": 6100
+    },
+    {
+     "vid": "NvZzGutKpqM",
+     "title": "Master Array Problem Solving in C++ | Striver's A2Z DSA",
+     "channel": "take U forward",
+     "duration_s": 1987,
+     "views": 11000
+    },
+    {
+     "vid": "scZtC5cMj08",
+     "title": "Arrays in C++ Explained from Scratch | Striver's A2Z DSA",
+     "channel": "take U forward",
+     "duration_s": 1673,
+     "views": 9400
+    },
+    {
+     "vid": "ZZ6fOyM6-M8",
+     "title": "Master Functions in C++ | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2650,
+     "views": 8300
+    },
+    {
+     "vid": "RkMrg2SPR6w",
+     "title": "Master Loops in C++ with Coding Problems | Striver's A2Z DSA",
+     "channel": "take U forward",
+     "duration_s": 4654,
+     "views": 11000
+    },
+    {
+     "vid": "ljL9wfJ_skI",
+     "title": "Master Conditional Statements in C++ | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2084,
+     "views": 8700
+    },
+    {
+     "vid": "EsD8If1c4zg",
+     "title": "Master C++ Operators & Type Conversion | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2846,
+     "views": 9200
+    },
+    {
+     "vid": "VUkYs5yj-6E",
+     "title": "C++ Programming for Absolute Beginners I Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 4789,
+     "views": 30000
+    },
+    {
+     "vid": "4j76dXjfuVc",
+     "title": "Best Programming Language to Learn in 2026? | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2353,
+     "views": 17000
+    },
+    {
+     "vid": "WYMmbu9r2Ek",
+     "title": "Why Your Code Fails on Hidden Test Cases (And How to Fix It!) | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 1307,
+     "views": 16000
+    },
+    {
+     "vid": "N84O4EuJ45w",
+     "title": "Master Problem Solving Before Learning Any Programming Language | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2602,
+     "views": 14000
+    },
+    {
+     "vid": "Lf9kpRqkkmQ",
+     "title": "How to Convert Any Problem into an Algorithm? | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 2115,
+     "views": 16000
+    },
+    {
+     "vid": "4oeruUkBJdE",
+     "title": "Knowing a Programming Language is NOT Enough ? | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 1485,
+     "views": 28000
+    },
+    {
+     "vid": "Wr_P53PRBMU",
+     "title": "How Does a Computer Actually Execute Your Code? | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 1897,
+     "views": 27000
+    },
+    {
+     "vid": "1ie4NCszbKQ",
+     "title": "Programming Language doesn't matter | Strivers A2Z DSA Sheet",
+     "channel": "take U forward",
+     "duration_s": 473,
+     "views": 124000
+    },
+    {
+     "vid": "7uZB4czVuDQ",
+     "title": "Launching C++ Sheet for Beginners | Most in-depth on the Internet 🚀",
+     "channel": "take U forward",
+     "duration_s": 234,
+     "views": 51000
+    },
+    {
+     "vid": "4Xh9DLUQCWs",
+     "title": "Launching the best DSA Course + Platform",
+     "channel": "take U forward",
+     "duration_s": 2189,
+     "views": 292000
+    },
+    {
+     "vid": "z9bJUPxzFOw",
+     "title": "L18. Implement LRU Cache",
+     "channel": "take U forward",
+     "duration_s": 1496,
+     "views": 402000
+    },
+    {
+     "vid": "cEadsbTeze4",
+     "title": "L17. The Celebrity Problem | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 977,
+     "views": 172000
+    },
+    {
+     "vid": "NwBvene4Imo",
+     "title": "L16. Sliding Window Maximum | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1198,
+     "views": 291000
+    },
+    {
+     "vid": "eay-zoSRkVc",
+     "title": "L15. Stock Span Problem | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1161,
+     "views": 177000
+    },
+    {
+     "vid": "jmbuRzYPGrg",
+     "title": "L14. Remove K Digits | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 929,
+     "views": 185000
+    },
+    {
+     "vid": "ttVu6G7Ayik",
+     "title": "L13. Maximal Rectangle | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 732,
+     "views": 155000
+    },
+    {
+     "vid": "Bzat9vgD0fs",
+     "title": "L12. Largest Rectangle in Histogram | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1902,
+     "views": 360000
+    },
+    {
+     "vid": "_eYGqw_VDR4",
+     "title": "L11. Aestroid Collisions | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1049,
+     "views": 195000
+    },
+    {
+     "vid": "gIrMptNPf5M",
+     "title": "L10. Sum of subarray ranges | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 634,
+     "views": 192000
+    },
+    {
+     "vid": "v0e8p9JCgRc",
+     "title": "L9. Sum of Subarray Minimum | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1415,
+     "views": 411000
+    },
+    {
+     "vid": "1_5VuquLbXg",
+     "title": "L8. Trapping Rainwater | 2 Approaches | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1738,
+     "views": 490000
+    },
+    {
+     "vid": "zMdbdGJNlh4",
+     "title": "L7. Previous Smaller Element | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 491,
+     "views": 132000
+    },
+    {
+     "vid": "7PrncD7v9YQ",
+     "title": "L6. Next Greater Element - II | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 941,
+     "views": 287000
+    },
+    {
+     "vid": "e7XQLtOQM3I",
+     "title": "L5. Next Greater Element | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1105,
+     "views": 436000
+    },
+    {
+     "vid": "NdDIaH91P0g",
+     "title": "L4. Implement Min Stack | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 1255,
+     "views": 305000
+    },
+    {
+     "vid": "xwjS0iZhw4I",
+     "title": "L2. Check for Balanced Parentheses | Stack and Queue",
+     "channel": "take U forward",
+     "duration_s": 748,
+     "views": 284000
+    },
+    {
+     "vid": "4pIc9UBHJtk",
+     "title": "L3. Prefix, Infix, and Postfix Conversion | Stack and Queue Playlist",
+     "channel": "take U forward",
+     "duration_s": 3047,
+     "views": 650000
+    },
+    {
+     "vid": "tqQ5fTamIN4",
+     "title": "L1. Introduction to Stack and Queue | Implementation using Data Structures",
+     "channel": "take U forward",
+     "duration_s": 3906,
+     "views": 1300000
+    },
+    {
+     "vid": "1ibsQrnuEEg",
+     "title": "L13. Fractional Knapsack Algorithm",
+     "channel": "take U forward",
+     "duration_s": 1121,
+     "views": 223000
+    },
+    {
+     "vid": "IIqVFvKE6RY",
+     "title": "L12. Candy | Slope Approach Intuition Based",
+     "channel": "take U forward",
+     "duration_s": 1810,
+     "views": 183000
+    },
+    {
+     "vid": "cHT6sG_hUZI",
+     "title": "L11. Valid Parenthesis String | Multiple Approaches",
+     "channel": "take U forward",
+     "duration_s": 1569,
+     "views": 277000
+    },
+    {
+     "vid": "AsGzwR_FWok",
+     "title": "L10. Minimum number of platforms required in a railway station",
+     "channel": "take U forward",
+     "duration_s": 1090,
+     "views": 197000
+    },
+    {
+     "vid": "xxRE-46OCC8",
+     "title": "L9. Insert Intervals | Greedy Algorithms Playlist",
+     "channel": "take U forward",
+     "duration_s": 796,
+     "views": 169000
+    },
+    {
+     "vid": "HDHQ8lAWakY",
+     "title": "L8. Non Overlapping Intervals | Greedy Algorithms Playlist",
+     "channel": "take U forward",
+     "duration_s": 526,
+     "views": 166000
+    },
+    {
+     "vid": "mKfhTotEguk",
+     "title": "L7. N Meeting in One Room | Greedy Algorithms Playlist",
+     "channel": "take U forward",
+     "duration_s": 792,
+     "views": 222000
+    },
+    {
+     "vid": "QbwltemZbRg",
+     "title": "L6. Job Sequencing Problem | Greedy Algorithm Playlist",
+     "channel": "take U forward",
+     "duration_s": 967,
+     "views": 278000
+    },
+    {
+     "vid": "7SBVnw7GSTk",
+     "title": "L5. Jump Game - II | Greedy Algorithm Playlist",
+     "channel": "take U forward",
+     "duration_s": 1005,
+     "views": 325000
+    },
+    {
+     "vid": "tZAa_jJ3SwQ",
+     "title": "L4. Jump Game - I | Greedy Algorithm Playlist",
+     "channel": "take U forward",
+     "duration_s": 653,
+     "views": 318000
+    },
+    {
+     "vid": "3-QbX1iDbXs",
+     "title": "L3. Shortest Job First (or SJF) CPU Scheduling",
+     "channel": "take U forward",
+     "duration_s": 440,
+     "views": 184000
+    },
+    {
+     "vid": "n_tmibEhO6Q",
+     "title": "L2. Lemonade Change | Greedy Algorithm Playlist",
+     "channel": "take U forward",
+     "duration_s": 540,
+     "views": 196000
+    },
+    {
+     "vid": "DIX2p7vb9co",
+     "title": "L1. Assign Cookies | Greedy Algorithm Playlist",
+     "channel": "take U forward",
+     "duration_s": 651,
+     "views": 623000
+    },
+    {
+     "vid": "WJaij9ffOIY",
+     "title": "L12. Minimum Window Substring | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1626,
+     "views": 389000
+    },
+    {
+     "vid": "7wYGbV_LsX4",
+     "title": "L11. Subarray with k different integers | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1249,
+     "views": 215000
+    },
+    {
+     "vid": "j_QOv9OT9Og",
+     "title": "L10. Count number of Nice subarrays | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 294,
+     "views": 230000
+    },
+    {
+     "vid": "XnMdNUkX6VM",
+     "title": "L9. Binary Subarrays With Sum | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1227,
+     "views": 367000
+    },
+    {
+     "vid": "_eNhaDCr6P0",
+     "title": "L8. Longest Repeating Character Replacement | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1521,
+     "views": 464000
+    },
+    {
+     "vid": "xtqN4qlgr8s",
+     "title": "L7. Number of Substrings Containing All Three Characters | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1180,
+     "views": 308000
+    },
+    {
+     "vid": "teM9ZsVRQyc",
+     "title": "L6. Longest Substring With At Most K Distinct Characters | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1292,
+     "views": 266000
+    },
+    {
+     "vid": "e3bs0uA1NhQ",
+     "title": "L5. Fruit Into Baskets | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1802,
+     "views": 340000
+    },
+    {
+     "vid": "3E4JBHSLpYk",
+     "title": "L4. Max Consecutive Ones III | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1798,
+     "views": 429000
+    },
+    {
+     "vid": "-zSxTJkcdAo",
+     "title": "L3. Longest Substring Without Repeating Characters | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 1389,
+     "views": 800000
+    },
+    {
+     "vid": "pBWCOCS636U",
+     "title": "L2. Maximum Points You Can Obtain from Cards | 2 Pointers and Sliding Window Playlist",
+     "channel": "take U forward",
+     "duration_s": 673,
+     "views": 416000
+    },
+    {
+     "vid": "9kdHxplyl5I",
+     "title": "L1. Introduction to Sliding Window and 2 Pointers | Templates | Patterns",
+     "channel": "take U forward",
+     "duration_s": 2215,
+     "views": 1300000
+    },
+    {
+     "vid": "glKWkmKFlMw",
+     "title": "L8. Smallest Prime Factor (SPF) | Prime Factorisation | Query Based Problem | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 1017,
+     "views": 77000
+    },
+    {
+     "vid": "os82DjD2-MA",
+     "title": "L7. Count Prime in a range L-R | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 999,
+     "views": 53000
+    },
+    {
+     "vid": "g5Fuxn_AvSk",
+     "title": "L6. Sieve of Eratosthenes | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 1107,
+     "views": 245000
+    },
+    {
+     "vid": "hFWckDXE-K8",
+     "title": "L5. Power Exponentiation | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 759,
+     "views": 136000
+    },
+    {
+     "vid": "LT7XhVdeRyg",
+     "title": "L4. Print all prime factors of a Number | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 1133,
+     "views": 177000
+    },
+    {
+     "vid": "MJcckSfoYdI",
+     "title": "L3. Check if a Number if Prime or not | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 430,
+     "views": 148000
+    },
+    {
+     "vid": "Ae_Ag_saG9s",
+     "title": "L2. Print all Divisors of a Number | Maths Playlist",
+     "channel": "take U forward",
+     "duration_s": 550,
+     "views": 118000
+    },
+    {
+     "vid": "pBD4B1tzgVc",
+     "title": "L9. Divide Two Integers without using Multiplication and Division Operators | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 1152,
+     "views": 279000
+    },
+    {
+     "vid": "WqGb7159h7Q",
+     "title": "L8. XOR of Numbers in a Given Range | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 578,
+     "views": 155000
+    },
+    {
+     "vid": "UA5JnV1J2sI",
+     "title": "L7. Single Number III | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 1443,
+     "views": 187000
+    },
+    {
+     "vid": "5Bb2nqA40JY",
+     "title": "L6. Single Number II | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 1879,
+     "views": 194000
+    },
+    {
+     "vid": "sFBCAl8yBfE",
+     "title": "L5. Single Number-I | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 432,
+     "views": 138000
+    },
+    {
+     "vid": "LqKaUv1G3_I",
+     "title": "L4. Power Set | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 758,
+     "views": 251000
+    },
+    {
+     "vid": "OOdrmcfZXd8",
+     "title": "L3. Minimum Bit Flips to Convert Number | Bit Manipulation",
+     "channel": "take U forward",
+     "duration_s": 420,
+     "views": 206000
+    },
+    {
+     "vid": "nttpF8kwgd4",
+     "title": "L2. Must Know Tricks in Bit Manipulation | Swap two numbers without third variable",
+     "channel": "take U forward",
+     "duration_s": 2505,
+     "views": 555000
+    },
+    {
+     "vid": "qQd-ViW7bfk",
+     "title": "L1. Introduction to Bit Manipulation | 1's 2's Compliment | Bit Operators",
+     "channel": "take U forward",
+     "duration_s": 2343,
+     "views": 786000
+    },
+    {
+     "vid": "0bHoB32fuj0",
+     "title": "Don't watch my A2Z DSA Course",
+     "channel": "take U forward",
+     "duration_s": 504,
+     "views": 4800000
+    },
+    {
+     "vid": "mG3KLugbOdc",
+     "title": "L28. Design a Browser History | LinkedList Implementation",
+     "channel": "take U forward",
+     "duration_s": 878,
+     "views": 100000
+    },
+    {
+     "vid": "q570bKdrnlw",
+     "title": "L27. Clone a LinkedList with Next and Random Pointers | Copy List with Random Pointers",
+     "channel": "take U forward",
+     "duration_s": 1980,
+     "views": 220000
+    },
+    {
+     "vid": "8ocB7a_c-Cc",
+     "title": "L26. Sort a Linked List | Merge Sort and Brute Force",
+     "channel": "take U forward",
+     "duration_s": 1331,
+     "views": 336000
+    },
+    {
+     "vid": "ykelywHJWLg",
+     "title": "L24. Flattening a LinkedList | Multiple Approaches with Dry Run",
+     "channel": "take U forward",
+     "duration_s": 1978,
+     "views": 208000
+    },
+    {
+     "vid": "1zktEppsdig",
+     "title": "L25. Merge K Sorted Lists | Multiple Approaches",
+     "channel": "take U forward",
+     "duration_s": 1802,
+     "views": 171000
+    },
+    {
+     "vid": "jXu-H7XuClE",
+     "title": "L23. Merge two sorted Linked Lists",
+     "channel": "take U forward",
+     "duration_s": 1135,
+     "views": 208000
+    },
+    {
+     "vid": "uT7YI7XbTY8",
+     "title": "L22. Rotate a LinkedList",
+     "channel": "take U forward",
+     "duration_s": 730,
+     "views": 204000
+    },
+    {
+     "vid": "lIar1skcQYI",
+     "title": "L21. Reverse Nodes in K Group Size of LinkedList",
+     "channel": "take U forward",
+     "duration_s": 1471,
+     "views": 324000
+    },
+    {
+     "vid": "YJKVTnOJXSY",
+     "title": "L20. Remove duplicates from sorted DLL",
+     "channel": "take U forward",
+     "duration_s": 773,
+     "views": 125000
+    },
+    {
+     "vid": "YitR4dQsddE",
+     "title": "L19. Find all Pairs with given Sum in DLL",
+     "channel": "take U forward",
+     "duration_s": 854,
+     "views": 133000
+    },
+    {
+     "vid": "Mh0NH_SD92k",
+     "title": "L18. Delete all occurrences of a Key in DLL",
+     "channel": "take U forward",
+     "duration_s": 673,
+     "views": 153000
+    },
+    {
+     "vid": "2Kd0KKmmHFc",
+     "title": "L17. Find the starting point of the Loop/Cycle in LinkedList | Multiple Approaches",
+     "channel": "take U forward",
+     "duration_s": 1362,
+     "views": 262000
+    },
+    {
+     "vid": "ePpV-_pfOeI",
+     "title": "L16. Delete the middle node of the LinkedList",
+     "channel": "take U forward",
+     "duration_s": 996,
+     "views": 139000
+    },
+    {
+     "vid": "I4g1qbkTPus",
+     "title": "L15. Find the length of the Loop in LinkedList",
+     "channel": "take U forward",
+     "duration_s": 841,
+     "views": 178000
+    },
+    {
+     "vid": "wiOo4DC5GGA",
+     "title": "L14. Detect a loop or cycle in LinkedList | With proof and Intuition",
+     "channel": "take U forward",
+     "duration_s": 1226,
+     "views": 315000
+    },
+    {
+     "vid": "7LjQ57RqgEc",
+     "title": "L13. Find the middle element of the LinkedList | Multiple Approaches",
+     "channel": "take U forward",
+     "duration_s": 877,
+     "views": 228000
+    }
+   ]
   }
  ],
- "built": 1796945349
+ "built": 1796951275
 }
