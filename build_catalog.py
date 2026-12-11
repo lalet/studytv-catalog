@@ -23,11 +23,14 @@ def channel_videos(entries, limit=100):
     return kept[:limit]
 
 
-def build(config, extract):
-    """`extract(entry)` returns yt-dlp's flat info for one playlists.json entry."""
+def build(config, extract, known=None):
+    """`extract(entry)` returns yt-dlp's flat info for one playlists.json entry; entries in `known` (by slug) are reused."""
     out = []
     for p in config["playlists"]:
         assert ("id" in p) != ("channel" in p), f"give exactly one of id and channel: {p}"
+        if known and (p.get("id") or p["channel"]) in known:
+            out.append({**known[p.get("id") or p["channel"]], "track": p["track"], "level": p["level"]})
+            continue
         d = extract(p)
         if "channel" in p:
             handle = p["channel"]
@@ -68,6 +71,7 @@ def main(argv=None):
     args = argparse.ArgumentParser()
     args.add_argument("--config", type=Path, default=ROOT / "study/playlists.json")
     args.add_argument("--out", type=Path, default=ROOT / "app/src/main/assets/catalog.json")
+    args.add_argument("--reuse", action="store_true", help="keep the playlists already in --out, extract only new ones")
     args = args.parse_args(argv)
     from yt_dlp import YoutubeDL
 
@@ -79,7 +83,10 @@ def main(argv=None):
                 return channels.extract_info(f"https://www.youtube.com/{p['channel']}/videos", download=False)
             return ydl.extract_info(f"https://www.youtube.com/playlist?list={p['id']}", download=False)
 
-        catalog = build(config, extract)
+        known = None
+        if args.reuse and args.out.exists():
+            known = {p["slug"]: p for p in json.loads(args.out.read_text())["playlists"]}
+        catalog = build(config, extract, known)
     write(catalog, args.out)
 
 

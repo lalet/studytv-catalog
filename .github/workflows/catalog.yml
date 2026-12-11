@@ -18,11 +18,21 @@ jobs:
       - run: pip install yt-dlp
       - run: python build_catalog.py --config playlists.json --out catalog.json
       - run: python check_catalog.py --config playlists.json --catalog catalog.json
+      # a TV merge may land on main during the build; then take its playlists.json and build only what it added
       - name: Commit if changed
         run: |
-          git add catalog.json
-          git diff --quiet --cached && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update catalog"
-          git push
+          for try in 1 2 3 4 5; do
+            git add catalog.json
+            git diff --quiet --cached && exit 0
+            git commit -q -m "Update catalog"
+            git push -q origin HEAD && exit 0
+            git fetch -q origin main
+            git reset -q origin/main
+            git checkout origin/main -- playlists.json
+            python build_catalog.py --config playlists.json --out catalog.json --reuse
+            python check_catalog.py --config playlists.json --catalog catalog.json
+          done
+          echo "could not push after 5 tries"
+          exit 1

@@ -1,0 +1,93 @@
+# Copy to .github/workflows/tv-pr.yml in the public catalog repo, with tv_pr.py at its root.
+# Checks and merges the pull requests the Study TV gateway opens from tv/ branches,
+# with the rebuilt catalog.json in the same merge, so the TV sees it as soon as it lands.
+name: tv-pr
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: write
+  pull-requests: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  add:
+    # only the gateway's branches in this repo, never forks
+    if: github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.event.pull_request.head.ref, 'tv/')
+    runs-on: ubuntu-latest
+    env:
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      HEAD_REF: ${{ github.event.pull_request.head.ref }}
+    steps:
+      # main's scripts run, never the pull request's
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          # the merge step pushes with the token itself, so no other step can
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Take the one added entry
+        run: |
+          git fetch -q --no-tags origin "$HEAD_SHA"
+          base=$(git merge-base origin/main "$HEAD_SHA")
+          changed=$(git diff --name-only "$base" "$HEAD_SHA")
+          if [ "$changed" != playlists.json ]; then echo "only playlists.json may change, not: $changed" | tee -a log.txt; exit 1; fi
+          git show "$base:playlists.json" > "$RUNNER_TEMP/base.json"
+          git show "$HEAD_SHA:playlists.json" > "$RUNNER_TEMP/head.json"
+          python tv_pr.py check "$RUNNER_TEMP/base.json" "$RUNNER_TEMP/head.json" "$RUNNER_TEMP/entry.json" 2>&1 | tee -a log.txt
+          python tv_pr.py apply "$RUNNER_TEMP/entry.json" 2>&1 | tee -a log.txt
+      - run: pip install yt-dlp
+      - name: Build the new entry and check the catalog
+        run: |
+          python build_catalog.py --config playlists.json --out catalog.json --reuse 2>&1 | tee -a log.txt
+          python check_catalog.py --config playlists.json --catalog catalog.json 2>&1 | tee -a log.txt
+      # other TV pull requests may merge meanwhile, so the entry and the catalog go on top of the latest main each try
+      - name: Merge with the rebuilt catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')"
+          git commit -q -m "Add \`${HEAD_REF#tv/}\`" playlists.json catalog.json
+          for try in 1 2 3 4 5; do
+            git -c http.extraheader="$auth" push -q --force origin "HEAD:refs/heads/$HEAD_REF"
+            # GitHub checks mergeability after a push
+            sleep 10
+            if gh pr merge "$PR" -R "$REPO" --squash --delete-branch --match-head-commit "$(git rev-parse HEAD)"; then
+              exit 0
+            fi
+            git fetch -q origin main
+            if ! git merge-base --is-ancestor origin/main HEAD; then
+              git reset -q --hard origin/main
+              # yt-dlp is unpinned, so it never sees the token
+              env -u GH_TOKEN python tv_pr.py apply "$RUNNER_TEMP/entry.json" 2>&1 | tee -a log.txt
+              env -u GH_TOKEN python build_catalog.py --config playlists.json --out catalog.json --reuse 2>&1 | tee -a log.txt
+              env -u GH_TOKEN python check_catalog.py --config playlists.json --catalog catalog.json 2>&1 | tee -a log.txt
+              git commit -q -m "Add \`${HEAD_REF#tv/}\`" playlists.json catalog.json
+            fi
+          done
+          echo "could not merge after 5 tries" | tee -a log.txt
+          exit 1
+      # an open pull request would block this id at the gateway
+      - name: Comment and close
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh pr view "$PR" -R "$REPO" --json state -q .state)" = OPEN || exit 0
+          {
+            echo "Study TV could not add this source:"
+            echo '```'
+            tail -n 20 log.txt 2>/dev/null || echo "see the run log"
+            echo '```'
+            echo "$GITHUB_SERVER_URL/$REPO/actions/runs/$GITHUB_RUN_ID"
+          } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$PR" -R "$REPO" --body-file "$RUNNER_TEMP/comment.md" || true
+          gh pr close "$PR" -R "$REPO" --delete-branch
