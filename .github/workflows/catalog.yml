@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
+  # a merged TV pull request
+  push:
+    branches: [main]
+    paths: [playlists.json]
 permissions:
   contents: write
 concurrency: catalog
@@ -16,9 +20,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yt-dlp
-      - run: python build_catalog.py --config playlists.json --out catalog.json
+      - run: python build_catalog.py --config playlists.json --out catalog.json ${{ github.event_name == 'push' && '--reuse' || '' }}
       - run: python check_catalog.py --config playlists.json --catalog catalog.json
-      # a TV merge may land on main during the build; then take its playlists.json and build only what it added
+      # another merge may land on main during the build; then take its playlists.json and build only what it added
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
