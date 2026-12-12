@@ -30653,7 +30653,86 @@
      "views": 46000
     }
    ]
+  },
+  {
+   "slug": "PLpIkg8OmuX-Kqkb8DqDe_4-Tiav6ilS_L",
+   "track": "dsa",
+   "level": "intermediate",
+   "title": "Difference Array Technique: Concepts & Questions",
+   "channel": "codestorywithMIK",
+   "videos": [
+    {
+     "vid": "ZHNVmtm08WY",
+     "title": "Introduction | What | How | Difference Array Technique: Concepts & Questions - 1 | codestorywithMIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 1570,
+     "views": 65000
+    },
+    {
+     "vid": "_lC3Wb5di2s",
+     "title": "Shifting Letters II | Leetcode 2381 | Difference Array Technique: Concepts & Questions - 2 | MIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 2184,
+     "views": 24000
+    },
+    {
+     "vid": "8xHewtmPULs",
+     "title": "Zero Array Transformation II | Brute Force | Better | Leetcode 3356 | codestorywithMIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 2543,
+     "views": 25000
+    },
+    {
+     "vid": "JbF-Bsm4yak",
+     "title": "Zero Array Transformation I | Brute Force | Optimal | Leetcode 3356 | codestorywithMIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 1114,
+     "views": 16000
+    },
+    {
+     "vid": "BaEebscdBJM",
+     "title": "Maximum Frequency of an Element After Performing Operations I | Difference Array | Leetcode 3346",
+     "channel": "codestorywithMIK",
+     "duration_s": 1974,
+     "views": 11000
+    },
+    {
+     "vid": "hSyXvam4Us4",
+     "title": "Maximum Frequency of an Element After Performing Operations II | Difference Array | Leetcode 3347",
+     "channel": "codestorywithMIK",
+     "duration_s": 1831,
+     "views": 13000
+    },
+    {
+     "vid": "GluIvp5NaGw",
+     "title": "Increment Submatrices by One | Difference Array Technique in 2-D Array | Leetcode 2536 | MIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 1044,
+     "views": 9700
+    },
+    {
+     "vid": "sG5Lm8vi-2Q",
+     "title": "Difference Array Technique with Jumps | Detailed | Concepts & Questions - 8 | codestorywithMIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 1674,
+     "views": 7700
+    },
+    {
+     "vid": "O3rF3W23PNg",
+     "title": "XOR After Range Multiplication Queries II | Leetcode 3655 | Difference Array & Questions - 9 | MIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 1840,
+     "views": 12000
+    },
+    {
+     "vid": "OzBKFDXNCkY",
+     "title": "Minimum Moves to Make Array Complementary | Beginner Friendly | Super Detailed | Leetcode 1674 | MIK",
+     "channel": "codestorywithMIK",
+     "duration_s": 3312,
+     "views": 12000
+    }
+   ]
   }
  ],
- "built": 1797028868
+ "built": 1797088866
 }
